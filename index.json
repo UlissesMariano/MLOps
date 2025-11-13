@@ -1,0 +1,23 @@
+[
+    {
+        "id_modelo": "modelo_inv0001",
+        "nome_modelo": "Detecção de Fraude em E-commerce",
+        "tipo_modelo": "classificacao",
+        "status": "ativo",
+        "caminho_metadata": "metadata/modelo_inv0001.json"
+    },
+    {
+        "id_modelo": "modelo_inv0002",
+        "nome_modelo": "Sobrevivência no Titanic",
+        "tipo_modelo": "classificacao",
+        "status": "ativo",
+        "caminho_metadata": "metadata/modelo_inv0002.json"
+    },
+    {
+        "id_modelo": "modelo_inv0003",
+        "nome_modelo": "Risco de Diabetes",
+        "tipo_modelo": "classificacao",
+        "status": "ativo",
+        "caminho_metadata": "metadata/modelo_inv0003.json"
+    }
+]

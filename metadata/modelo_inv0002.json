@@ -1,0 +1,36 @@
+{
+    "id_modelo": "modelo_inv0002",
+    "nome_modelo": "Sobrevivência no Titanic",
+    "tipo_modelo": "classificacao",
+    "caminhos": {
+        "referencia": "dados/modelo_inv0002/referencia.csv",
+        "dados_mensais": "dados/modelo_inv0002/"
+        
+    },
+    "target": "Survived",
+    "features": [
+        "PassengerId",
+        "Pclass",
+        "Name",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Ticket",
+        "Fare",
+        "Cabin",
+        "Embarked"
+    ],
+    "metricas_monitoradas": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc"
+    ],
+    "limiares_alerta": {
+        "dataset_drift": 0.1,
+        "f1": 0.75
+    },
+    "status": "ativo"
+}
